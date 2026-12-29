@@ -23,6 +23,20 @@ Gradients for robot controllers on chips with no operating system. While buildin
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/sanjeevi0078/ghostfix"><img src="https://raw.githubusercontent.com/sanjeevi0078/ghostfix/main/docs/assets/hero.svg" alt="GhostFix: 90 planes, one spot, 25 knots."></a>
+<h3><a href="https://github.com/sanjeevi0078/ghostfix">GhostFix</a></h3>
+Looks for GPS spoofing in a day of public flight data. On 27 December 2026, <b>90 aircraft</b> at cruising height all reported being within 1 km of one point near Myanmar, at about 25 knots. In <b>70%</b> of those reports the GPS still called itself healthy. Consistent with spoofing, not proof of it.
+<br><br><sub>Java 21 · Python · 3.48 GB streamed, never unpacked · <a href="https://adsb.lol">data: adsb.lol</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/sanjeevi0078/puttrunet"><img src="https://raw.githubusercontent.com/sanjeevi0078/puttrunet/main/docs/assets/hero.svg" alt="PuttruNet: 3,952 questions, and this medicine book fully answers 578."></a>
+<h3><a href="https://github.com/sanjeevi0078/puttrunet">PuttruNet</a></h3>
+Asks a 1992 book of Siddha medicine the 16 questions a clinical trial needs answered, for each of 247 recipes. It fully answers <b>578 of 3,952</b>. Along the way a language model wrote <b>20 recipes from memory</b>; a provenance test caught them, and they are kept as evidence.
+<br><br><sub>Python · OCR · graph neural networks · final-year team project</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/sanjeevi0078/oncofind"><img src="https://raw.githubusercontent.com/sanjeevi0078/oncofind/main/docs/assets/hero.svg" alt="oncofind: this gene does nothing, yet three of 17 tests say it matters."></a>
 <h3><a href="https://github.com/sanjeevi0078/oncofind">oncofind</a></h3>
 Searches real cancer cohorts for genes linked to survival. Trying 17 ways to split patients makes a useless gene look important in <b>36%</b> of simulated studies. With the correction it is <b>5.6%</b>.
