@@ -45,8 +45,8 @@ Searches real cancer cohorts for genes linked to survival. Trying 17 ways to spl
 <td width="50%" valign="top">
 <a href="https://github.com/sanjeevi0078/elevare"><img src="https://raw.githubusercontent.com/sanjeevi0078/elevare/main/docs/assets/hero.svg" alt="Elevare: one raw idea in, six steps later, a report."></a>
 <h3><a href="https://github.com/sanjeevi0078/elevare">Elevare</a></h3>
-A LangGraph workflow that takes a startup idea through six steps and writes a report, with an MCP server so other AI clients can use its seven tools. A prototype, not a product.
-<br><br><sub>Python · LangGraph · FastAPI · MCP</sub>
+Rebuilt from a six-step workflow into a durable agent runtime for founders. Every tool call goes through one audited choke point: contract, policy, append-only log, human approval. It runs on a <b>local</b> model, so nothing leaves the machine. 11 tools, 5 recorded decisions, 4 CI eval gates. Still a prototype: not deployed, no users, no live model scores yet.
+<br><br><sub>Python · LangGraph · PostgreSQL · FastAPI · MCP</sub>
 </td>
 </tr>
 </table>
