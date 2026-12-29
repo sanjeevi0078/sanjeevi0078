@@ -43,10 +43,10 @@ Searches real cancer cohorts for genes linked to survival. Trying 17 ways to spl
 <br><br><sub>Python · NumPy · TCGA data · <a href="https://pypi.org/project/oncofind/">PyPI</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/sanjeevi0078/elevare"><img src="https://raw.githubusercontent.com/sanjeevi0078/elevare/main/docs/assets/hero.svg" alt="Elevare: one raw idea in, six steps later, a report."></a>
+<a href="https://github.com/sanjeevi0078/elevare"><img src="https://raw.githubusercontent.com/sanjeevi0078/elevare/main/docs/assets/hero.svg" alt="Elevare, a policy-gated agent runtime for founders."></a>
 <h3><a href="https://github.com/sanjeevi0078/elevare">Elevare</a></h3>
-A LangGraph workflow that takes a startup idea through six steps and writes a report, with an MCP server so other AI clients can use its seven tools. A prototype, not a product.
-<br><br><sub>Python · LangGraph · FastAPI · MCP</sub>
+An agent runtime for founders where every tool call passes one policy check, leaves an append-only audit record and waits for a human before anything is sent. 341 automated tests and 46 red-team cases. Still a prototype: not deployed, no users, no live model scores yet.
+<br><br><sub>Python · LangGraph · PostgreSQL · MCP</sub>
 </td>
 </tr>
 </table>
